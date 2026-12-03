@@ -1,36 +1,54 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Mophongdinhligioihantrungtam">
-    <title>MophongCLT</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website mô phỏng Định lí Giới hạn Trung tâm">
+    <title>Mô phỏng Định lí Giới hạn Trung tâm</title>
+
     <link rel="stylesheet" href="{{ url_for('static', path='/css/style.css') }}">
 </head>
+
 <body>
     <header class="hero">
         <div class="container">
-            <p class="eyebrow">LAPTRINHPYTHONNANGCAO</p>
-            <h1>DinhliGioihanTrungtam</h1>
-            <p>Quansatphanphoicuatrungbinhmaukhi ntang.</p>
+            <p class="eyebrow">LẬP TRÌNH PYTHON NÂNG CAO</p>
+            <h1>Định lí Giới hạn Trung tâm</h1>
+            <p>
+                Quan sát sự thay đổi của phân phối trung bình mẫu
+                khi kích thước mẫu tăng.
+            </p>
         </div>
     </header>
+
     <main class="container grid">
         <section class="card video-card">
-            <h2>Videomophong</h2>
-            <video controls playsinline preload="metadata" aria-label="Video mophongdinhligioihantrungtam">
-                <source src="{{ url_for('static', path='/video/clt_simulation.mp4') }}" type="video/mp4">
-                TrinhduyetcuabankhonghotrovideoHTML5.
+            <h2>Video mô phỏng</h2>
+
+            <video
+                controls
+                playsinline
+                preload="metadata"
+                aria-label="Video mô phỏng Định lí Giới hạn Trung tâm">
+
+                <source
+                    src="{{ url_for('static', path='/video/clt_simulation.mp4') }}"
+                    type="video/mp4">
+
+                Trình duyệt của bạn không hỗ trợ video HTML5.
             </video>
         </section>
+
         <aside class="card">
-            <h2>Cach quansat</h2>
+            <h2>Cách quan sát</h2>
+
             <ol>
-                <li>So sanhcackichthuocmaun.</li>
-                <li>Quansathistogramcuatrungbinhmau.</li>
-                <li>Danhgiaxuhuongtienvedangchuong.</li>
+                <li>So sánh các kích thước mẫu n.</li>
+                <li>Quan sát histogram của trung bình mẫu.</li>
+                <li>Đánh giá xu hướng tiến về dạng phân phối chuẩn.</li>
             </ol>
         </aside>
-    </main>    
+    </main>
 </body>
 </html>
